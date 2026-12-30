@@ -28,11 +28,11 @@ Developed through collaboration between [RaidanPro](https://raidan.pro) and [Pre
 **[12 models & adapters](https://huggingface.co/Yemen-JPT/models) · [6 datasets](https://huggingface.co/Yemen-JPT/datasets) · [1,651 agent skills](https://github.com/YemenJPT/YemenJPT-AI-Skills)**
 
 <!-- hf-stats-summary:start -->
-**Hugging Face · 12 releases:** 1,812 downloads (30d) · 4,157 total downloads
+**Hugging Face · 12 releases:** 1,800 downloads (30d) · 4,165 total downloads
 <!-- hf-stats-summary:end -->
 
 <!-- hf-stats-date:start -->
-<sub>Statistics updated: 2026-12-28 (UTC) · آخر تحديث للأرقام · <a href="https://github.com/YemenJPT/.github/actions/workflows/update-yemenjpt-model-stats.yml">Daily GitHub Actions refresh</a></sub>
+<sub>Statistics updated: 2026-12-30 (UTC) · آخر تحديث للأرقام · <a href="https://github.com/YemenJPT/.github/actions/workflows/update-yemenjpt-model-stats.yml">Daily GitHub Actions refresh</a></sub>
 <!-- hf-stats-date:end -->
 
 ### Model families · عائلات النماذج
@@ -100,7 +100,7 @@ Developed through collaboration between [RaidanPro](https://raidan.pro) and [Pre
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-investigator">tomvaillant/qwen3.5-9b-investigator</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:OSINT-Investigator:start -->
-<p><strong>Downloads (30d): 104 · Total: 333</strong></p>
+<p><strong>Downloads (30d): 102 · Total: 334</strong></p>
 <!-- hf-stats:OSINT-Investigator:end -->
 </td>
 <td width="50%" valign="top">
@@ -114,7 +114,7 @@ Developed through collaboration between [RaidanPro](https://raidan.pro) and [Pre
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-investigator">tomvaillant/qwen3.5-9b-investigator</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:Investigator-Light-v1:start -->
-<p><strong>Downloads (30d): 140 · Total: 370</strong></p>
+<p><strong>Downloads (30d): 138 · Total: 370</strong></p>
 <!-- hf-stats:Investigator-Light-v1:end -->
 </td>
 </tr>
@@ -144,7 +144,7 @@ Developed through collaboration between [RaidanPro](https://raidan.pro) and [Pre
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-researcher-v1">tomvaillant/qwen3.5-researcher-v1</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:Researcher-v1:start -->
-<p><strong>Downloads (30d): 114 · Total: 336</strong></p>
+<p><strong>Downloads (30d): 112 · Total: 336</strong></p>
 <!-- hf-stats:Researcher-v1:end -->
 </td>
 </tr>
@@ -174,7 +174,7 @@ Developed through collaboration between [RaidanPro](https://raidan.pro) and [Pre
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-editor-flash">tomvaillant/qwen3.5-9b-editor-flash</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:Editor-Flash-v1:start -->
-<p><strong>Downloads (30d): 97 · Total: 197</strong></p>
+<p><strong>Downloads (30d): 95 · Total: 197</strong></p>
 <!-- hf-stats:Editor-Flash-v1:end -->
 </td>
 </tr>
@@ -190,7 +190,7 @@ Developed through collaboration between [RaidanPro](https://raidan.pro) and [Pre
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-editor-flash">tomvaillant/qwen3.5-9b-editor-flash</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:Editor-Quick-v1:start -->
-<p><strong>Downloads (30d): 491 · Total: 744</strong></p>
+<p><strong>Downloads (30d): 493 · Total: 747</strong></p>
 <!-- hf-stats:Editor-Quick-v1:end -->
 </td>
 <td width="50%" valign="top">
@@ -220,7 +220,7 @@ Developed through collaboration between [RaidanPro](https://raidan.pro) and [Pre
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen-3.5-process-web">tomvaillant/qwen-3.5-process-web</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:WebProcessor-v1:start -->
-<p><strong>Downloads (30d): 13 · Total: 229</strong></p>
+<p><strong>Downloads (30d): 12 · Total: 229</strong></p>
 <!-- hf-stats:WebProcessor-v1:end -->
 </td>
 <td width="50%" valign="top">
@@ -250,7 +250,7 @@ Developed through collaboration between [RaidanPro](https://raidan.pro) and [Pre
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/gemma4-e4b-journalist">tomvaillant/gemma4-e4b-journalist</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:SafeGuard:start -->
-<p><strong>Downloads (30d): 832 · Total: 1,609</strong></p>
+<p><strong>Downloads (30d): 827 · Total: 1,613</strong></p>
 <!-- hf-stats:SafeGuard:end -->
 </td>
 <td width="50%" valign="top">
